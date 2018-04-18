@@ -78,7 +78,7 @@ DEPLOY_BASE_DIR=/home/www
 cd $DEPLOY_BASE_DIR
 rm -rf DEPLOY_BASE_DIR/octobererp
 cd DEPLOY_BASE_DIR
-git clone -b master  $repo_url
+git clone -b master  $REPO_URL
 
 rm -rf $DEPLOY_BASE_DIR/octobererp/storage/framework/sessions/
 rm -rf $DEPLOY_BASE_DIR/octobererp/storage/framework/logs/
