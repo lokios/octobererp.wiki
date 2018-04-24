@@ -31,8 +31,11 @@ attendance entry with geo:
 
 ===========
 Permissions:
+
 Attendance:  'olabs.oims.attendances',
+
 MR entry : ?
+
 MR entry backdate:?
 
 
