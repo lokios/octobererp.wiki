@@ -46,16 +46,20 @@ ALTER TABLE `olabs_widgets_reportwidgets`
 
 Screens :
 Fig 1) Manage Custom Report Widget
-octobererp/plugins/olabs/widgets/docs/Custom Widget 1.png
+![Custom Widget 1.png](https://github.com/lokios/octobererp/blob/master/plugins/olabs/widgets/docs/Custom%20Widget%201.png)
 
 Fig 2) Add/Edit Report Widget
-octobererp/plugins/olabs/widgets/docs/Custom Widget 2.png
+![Custom Widget 2.png](https://github.com/lokios/octobererp/blob/master/plugins/olabs/widgets/docs/Custom%20Widget%202.png)
+
 
 Fig 3) On Dashboard click manage widget > Add widget
-octobererp/plugins/olabs/widgets/docs/Custom Widget 3.png
+![Custom Widget 3.png](https://github.com/lokios/octobererp/blob/master/plugins/olabs/widgets/docs/Custom%20Widget%203.png)
+
 
 Fig 4) After adding custom widget module
-octobererp/plugins/olabs/widgets/docs/Custom Widget 4.png
+![Custom Widget 4.png](https://github.com/lokios/octobererp/blob/master/plugins/olabs/widgets/docs/Custom%20Widget%204.png)
+
 
 Fig 5) Added 2 custom widgets on dashboard
-octobererp/plugins/olabs/widgets/docs/Custom Widget 5.png
+![Custom Widget 5.png](https://github.com/lokios/octobererp/blob/master/plugins/olabs/widgets/docs/Custom%20Widget%205.png)
+
