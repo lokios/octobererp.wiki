@@ -30,19 +30,3 @@ Single user license - You may use it in 1 of commercial/non-commercial project
 
 DEMO - Android App http://downloads.appflutters.com/vss/app-release.apk
 
-Components:
-
-Featured/ Popular - Swipers
-Easy configurable options via JSON file
-Post - view as cards 
-Post detail pages - html viewer / links/ featured media/ photos/ videos/ photo viewer
-Share via email/ and social networks
-Custom features : about / contacts / gallery
-Complete source code with detailed documentation 
-Add-on features :
-
-Note* Wordpress required 
-
-Wordpress Blogs/Categories REST API integrated
-Integrate any categories /and posts pages via there REST URLs
-Customization & Support - on enquiry basis.
