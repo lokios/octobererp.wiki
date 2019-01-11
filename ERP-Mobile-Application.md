@@ -28,7 +28,7 @@ Setup document
 Single user license - You may use it in 1 of commercial/non-commercial project 
 
 
-DEMO - Android App
+DEMO - Android App http://downloads.appflutters.com/vss/app-release.apk
 
 Components:
 
