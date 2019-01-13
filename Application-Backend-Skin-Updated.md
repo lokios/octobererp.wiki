@@ -1,4 +1,4 @@
-Application backend skin updated with AdminLte bootstrap theme. 
+Application backend skin updated with AdminLte bootstrap theme. Created new backend theme in current frontend theme folder. 
 
 ![Login Page](https://github.com/lokios/octobererp/blob/master/docs/Backend_UI/image.png)
 
